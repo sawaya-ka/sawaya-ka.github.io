@@ -15,5 +15,6 @@ author_profile: true
 
 ## Work in Progress
 ---
-- Precise Asymptotics for Linear Rank Regression (with Y. Uematsu and M. Imaizumi).
-- High-Dimensional Gaussian Approximation via Group Structure.
+- High-dimensional rank regression: exact risk and effective-score phase transition (with Y. Uematsu and M. Imaizumi).
+- Finite-sample FDR control for deep variable selection without knockoff variables
+- Precise asymptotics for prediction-powered linear regression
