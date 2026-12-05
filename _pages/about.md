@@ -10,7 +10,7 @@ redirect_from:
 
 <span style="color: MediumSeaGreen; ">I am currently seeking a **postdoctoral position** starting in **April 2027 or later**!</span>
 
-<a href="/files/Kazuma_Sawaya_CV.pdf"
+<a href="/files/Kazuma_Sawaya_CV.pdf?v=0bcd9e451945"
    class="btn btn--primary"
    target="_blank"
    rel="noopener">
